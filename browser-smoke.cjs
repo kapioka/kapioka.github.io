@@ -15,7 +15,7 @@ const {createServer}=require('node:http'),{readFileSync}=require('node:fs'),{Dat
    }
    const file={'/':'index.html','/guestbook.html':'guestbook.html','/guestbook.js':'guestbook.js','/site-config.js':'site-config.js'}[req.url];
    if(!file){res.writeHead(404).end();return;}
-   res.writeHead(200,{'Content-Type':file.endsWith('.html')?'text/html; charset=utf-8':'application/javascript; charset=utf-8'});res.end(readFileSync('site/'+file));
+   res.writeHead(200,{'Content-Type':file.endsWith('.html')?'text/html; charset=utf-8':'application/javascript; charset=utf-8'});res.end(readFileSync('docs/'+file));
    }catch(e){res.writeHead(500).end(String(e));}
  });await new Promise(r=>server.listen(0,'127.0.0.1',r));env.SITE_ORIGIN='http://127.0.0.1:'+server.address().port;
  let browser;
