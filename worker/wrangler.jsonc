@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kapioka-guestbook",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-08",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": {"enabled": false},
+  "vars": {"SITE_ORIGIN": "https://kapioka.github.io"},
+  "d1_databases": [{"binding": "DB", "database_name": "kapioka-guestbook", "database_id": "REPLACE_WITH_APPROVED_DEDICATED_D1_ID", "migrations_dir": "migrations"}],
+  "ratelimits": [
+    {"name":"PUBLIC_LIMIT","namespace_id":"730701","simple":{"limit":30,"period":60}},
+    {"name":"POST_LIMIT","namespace_id":"730702","simple":{"limit":4,"period":60}}
+  ]
+}
