@@ -9,7 +9,7 @@
 @media(min-width:761px) and (max-width:980px){.rack{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .trail-links{display:flex;flex-direction:column;align-items:flex-start}.trail-links a{white-space:normal}
 
-.muse-shelf{margin-top:32px;padding:clamp(16px,3vw,24px);border:1px solid #315344;background:#fffcf4;box-shadow:3px 3px #c5d1bd}.muse-shelf .section-title{margin-bottom:8px}.muse-shelf>p{margin:0 0 16px;color:var(--muted);font-size:.94rem}.muse-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}.muse-list li{min-width:0;border-top:1px solid #c5d1bd;padding:10px 0 12px}.muse-list a{font-weight:800;display:inline-flex;align-items:center;min-height:44px;line-height:1.4;overflow-wrap:anywhere}.muse-list p{margin:0;color:var(--muted);font-size:.9rem}.muse-shelf .muse-note{margin:12px 0 0;font-size:.8rem}@media(max-width:760px){.muse-list{grid-template-columns:1fr}}
+.muse-shelf{margin-top:32px;padding:clamp(16px,3vw,24px);border:1px solid #315344;background:#fffcf4;box-shadow:3px 3px #c5d1bd}.muse-shelf .section-title{margin-bottom:8px}.muse-shelf>p{margin:0 0 12px;color:var(--muted);font-size:.94rem}.muse-steps{margin:0 0 18px;padding:12px 14px;background:#e5ede1;border-left:3px solid var(--accent);font-size:.94rem}.muse-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.muse-entry{min-width:0;padding:13px 15px;border:1px solid #b2c2aa;background:#fffdf7}.muse-entry h3{margin:4px 0 6px;font-size:1.1rem;line-height:1.4}.muse-entry p{margin:0 0 8px;color:var(--muted);font-size:.92rem}.muse-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}.muse-actions a,.muse-copy{min-height:44px;display:inline-flex;align-items:center;font-size:.88rem;font-weight:800;line-height:1.4}.muse-copy{cursor:pointer;font-family:inherit;text-align:left}.muse-copy:focus-visible{outline:3px solid #ac3e33;outline-offset:4px}.muse-entry details{margin-top:8px;font-size:.85rem}.muse-entry summary{min-height:44px;cursor:pointer;display:list-item;align-content:center;color:var(--accent)}.muse-entry textarea{display:block;width:100%;min-height:8em;resize:vertical;padding:9px;font:inherit;color:var(--ink);background:#fff;border:1px solid #849983;overflow-wrap:anywhere}.muse-status{display:block;min-height:1.4em;color:var(--accent);font-size:.82rem}.muse-shelf .muse-note{margin:15px 0 0;font-size:.8rem}.muse-related{margin-top:18px;border-top:1px solid #c5d1bd;padding-top:10px}.muse-related a{display:inline-flex;align-items:center;min-height:44px;font-weight:800}.muse-related p{margin:0;font-size:.88rem;color:var(--muted)}@media(max-width:760px){.muse-list{grid-template-columns:1fr}}
 </style></head><body>
 <header><div class="shell bar"><a class="home" href="#"><span class="mark" aria-hidden="true"></span>かぴおかの作品棚</a><nav aria-label="サイトの案内"><a href="#works">作品一覧</a><a href="#muse">Muse</a><a href="https://note.com/open_koala1852">note</a><a href="https://github.com/kapioka">GitHub</a><a href="https://kapioka.booth.pm/">BOOTH</a></nav></div></header>
 <main class="shell"><section class="hero" aria-labelledby="title"><div><div class="meta">KAPIOKA'S WORKS / 作品棚</div><h1 id="title">AIと作ったもの。</h1><p>日々の「ちょっと不便」から作りはじめました。</p><p>散歩の途中でお店を思い出す。台所でスマホに触らず次の手順を聞く。そんな道具や、ちょっと遊べるゲームを、この棚に並べています。</p></div>
@@ -26,17 +26,45 @@
 </div>
 </section>
 <section class="muse-shelf" aria-labelledby="muse">
-<div class="meta">MUSE / 専用コーナー</div>
-<div class="section-title"><h2 id="muse">Museで使うもの・作ったもの</h2></div>
-<p>Muse向けの運用ルール、スペース用プロンプト、再構築キット、関連作品をまとめました。</p>
-<ul class="muse-list">
-<li><div class="tag">運用・設定</div><a href="https://github.com/kapioka/ai-prompt-library/blob/main/prompts/agent-operations/muse-operations-rules.md">Muse運用ルール集 →</a><p>長期記憶、終了登録簿、チャットの整理など、Museを長く運用するための13項目。</p></li>
-<li><div class="tag">お出かけ</div><a href="https://github.com/kapioka/ai-prompt-library/blob/main/prompts/muse-spaces/chikaberu-lite.md">ちかベル簡易版 →</a><p>行きたい場所を登録し、現在地を送ると近い場所を教えてくれるスペース用プロンプト。常時自動通知は対象外。</p></li>
-<li><div class="tag">ゲーム</div><a href="https://github.com/kapioka/ai-prompt-library/blob/main/prompts/gaming/apex-dashboard/README.md">Apex ダッシュボード →</a><p>現在・次のマップや残り時間、公式情報を確認するダッシュボードの再構築キット。</p></li>
-<li><div class="tag">投資・市場</div><a href="https://github.com/kapioka/ai-prompt-library/blob/main/prompts/market-analysis/investment-dashboard-muse/README.md">投資統合ダッシュボード →</a><p>週次の市場分析と、登録した条件の日次チェックをまとめるMuse向け仕様キット。</p></li>
-<li><div class="tag">ものづくり / PDF</div><a href="https://github.com/kapioka/muse-plush-pattern">Museのぬいぐるみ型紙 →</a><p>20cmのぬいぐるみと11cmのバッグチャームの原寸型紙。実際の縫製は未検証。</p></li>
-</ul>
-<p class="muse-note">構築キットは完成アプリではありません。スペースや定期実行などの利用可否・料金は、ご自身の利用環境をご確認ください。</p>
+<div class="meta">MUSE / はじめての方にも</div>
+<div class="section-title"><h2 id="muse">Museで使ってみよう</h2></div>
+<p>「こんなことができたらいいな」を選んで、いつものMuseに頼んでみてください。GitHubの使い方を知らなくても大丈夫。</p>
+<p class="muse-steps"><strong>使い方：</strong> ① 気になるものを選ぶ　②「Museへのお願いをコピー」を押す　③ Museのチャットに貼り付けて送る。</p>
+<div class="muse-list">
+<article class="muse-entry"><div class="tag">運用・設定</div><h3>Muse運用ルール集</h3><p>長期記憶、終了登録簿、チャットの整理など、Museを長く運用するための13項目。</p><div class="muse-actions"><button type="button" class="muse-copy primary">Museへのお願いをコピー</button><a href="https://github.com/kapioka/ai-prompt-library/blob/main/prompts/agent-operations/muse-operations-rules.md">詳しい資料を見る</a></div><span class="muse-status" role="status"></span><details><summary>お願いの文章を見る・手動でコピー</summary><textarea readonly aria-label="Muse運用ルール集のお願い文">このURLの運用ルールを読んで、私のMuseに適用できる項目を確認してください。現在の設定と重複するものを整理し、変更が必要なときは事前に相談してください。
+
+https://github.com/kapioka/ai-prompt-library/blob/main/prompts/agent-operations/muse-operations-rules.md</textarea></details></article>
+<article class="muse-entry"><div class="tag">お出かけ</div><h3>ちかベル簡易版</h3><p>行きたい場所を登録し、現在地を送ると近い場所を教えてくれるスペース用プロンプト。常時自動通知は対象外。</p><div class="muse-actions"><button type="button" class="muse-copy primary">Museへのお願いをコピー</button><a href="https://github.com/kapioka/ai-prompt-library/blob/main/prompts/muse-spaces/chikaberu-lite.md">詳しい資料を見る</a></div><span class="muse-status" role="status"></span><details><summary>お願いの文章を見る・手動でコピー</summary><textarea readonly aria-label="ちかベル簡易版のお願い文">このURLのプロンプトに沿って、私が行きたい場所を登録し、外出先で現在地を送ると近い場所を教えてくれる「ちかベル簡易版」を作ってください。利用できる機能と料金を先に確認してください。
+
+https://github.com/kapioka/ai-prompt-library/blob/main/prompts/muse-spaces/chikaberu-lite.md</textarea></details></article>
+<article class="muse-entry"><div class="tag">ゲーム</div><h3>Apex ダッシュボード</h3><p>現在・次のマップや残り時間、公式情報を確認するダッシュボードの再構築キット。</p><div class="muse-actions"><button type="button" class="muse-copy primary">Museへのお願いをコピー</button><a href="https://github.com/kapioka/ai-prompt-library/blob/main/prompts/gaming/apex-dashboard/README.md">詳しい資料を見る</a></div><span class="muse-status" role="status"></span><details><summary>お願いの文章を見る・手動でコピー</summary><textarea readonly aria-label="Apex ダッシュボードのお願い文">このURLのREADMEと関連資料を読んで、Apex Legendsの現在のマップや次のマップ、残り時間を確認できる私用ダッシュボードを作ってください。利用できる機能と料金を先に確認してください。
+
+https://github.com/kapioka/ai-prompt-library/blob/main/prompts/gaming/apex-dashboard/README.md</textarea></details></article>
+<article class="muse-entry"><div class="tag">投資・市場</div><h3>投資統合ダッシュボード</h3><p>週次の市場分析と、登録した条件の日次チェックをまとめるMuse向け仕様キット。</p><div class="muse-actions"><button type="button" class="muse-copy primary">Museへのお願いをコピー</button><a href="https://github.com/kapioka/ai-prompt-library/blob/main/prompts/market-analysis/investment-dashboard-muse/README.md">詳しい資料を見る</a></div><span class="muse-status" role="status"></span><details><summary>お願いの文章を見る・手動でコピー</summary><textarea readonly aria-label="投資統合ダッシュボードのお願い文">このURLのREADMEと関連資料を読んで、週次の市場分析と私が登録した投資信託の条件チェックをまとめる非公開ダッシュボードを作ってください。まず架空データで検証し、利用できる機能と料金を先に確認してください。
+
+https://github.com/kapioka/ai-prompt-library/blob/main/prompts/market-analysis/investment-dashboard-muse/README.md</textarea></details></article>
+</div>
+<p class="muse-note">お願いを送ると、Museが資料を読んで設定やスペースの作成を進めるための入口になります。資料を読めない場合は「詳しい資料を見る」から開き、ファイルをMuseに渡してください。機能・料金・実際にできることは利用環境によって異なります。追加料金が発生する設定は確認してから進めてください。</p>
+<div class="muse-related"><div class="tag">MUSEで作ったもの / PDF</div><a href="https://github.com/kapioka/muse-plush-pattern">Museのぬいぐるみ型紙 →</a><p>20cmのぬいぐるみと11cmのバッグチャームの原寸型紙。縫製は未検証です。</p></div>
 </section>
 <aside class="trail" aria-labelledby="trail"><div><div class="meta">WEB DIARY / 制作の記録</div><h2 id="trail">AIと作ってきた道のり</h2><p>AIに自分のことを忘れてほしくなくて作り始めた、Personal Context vNext。記録の置き場が、考えごとや作業の続きを預けられる道具になるまで。</p></div><div class="trail-links"><a href="https://note.com/open_koala1852/n/nd82427176b59">noteで設計の話を読む →</a><a href="https://github.com/kapioka/personal-context-guide#自己設置版の技術資料">GitHubで技術資料を見る →</a><a href="https://note.com/open_koala1852/n/n5a4c2cdbde32">vNextの歩みをnoteで読む →</a></div></aside></main><footer class="shell footer"><span>かぴおか｜作ったものと、作ってみた話。</span><span class="end">HANDMADE HOMEPAGE / 2026</span></footer>
+<script>
+document.querySelectorAll(".muse-copy").forEach(button=>{
+ button.addEventListener("click",async()=>{
+  const card=button.closest(".muse-entry");
+  const field=card.querySelector("textarea");
+  const status=card.querySelector(".muse-status");
+  try {
+   if(!navigator.clipboard?.writeText) throw new Error("Clipboard unavailable");
+   await navigator.clipboard.writeText(field.value);
+   status.textContent="コピーしました。Museのチャットに貼り付けてください。";
+  } catch {
+   card.querySelector("details").open=true;
+   field.focus();
+   field.select();
+   status.textContent="文章を選択しました。コピーしてMuseに貼り付けてください。";
+  }
+ });
+});
+</script>
 </body></html>
