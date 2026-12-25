@@ -6,15 +6,18 @@ root = Path(__file__).resolve().parent.parent / 'docs'
 base = 'https://kapioka.github.io'
 class Page(HTMLParser):
     def __init__(self, text):
-        super().__init__(); self.canon=[]; self.desc=[]; self.ids=set(); self.links=[]; self.h1=0; self.title=0; self.cards=0; self.copy=0; self.readonly=0
+        super().__init__(); self.canon=[]; self.desc=[]; self.ids=set(); self.links=[]; self.h1=0; self.title=0; self.cards=0; self.copy=0; self.work_primary=[]; self.styles=[]; self.readonly=0
         self.feed(text)
     def handle_starttag(self, tag, attrs):
         a=dict(attrs)
         if 'id' in a:
             assert a['id'] not in self.ids, a['id']; self.ids.add(a['id'])
         if tag=='link' and a.get('rel')=='canonical': self.canon.append(a.get('href'))
+        if tag=='link' and a.get('rel')=='stylesheet': self.styles.append(a.get('href'))
         if tag=='meta' and a.get('name')=='description': self.desc.append(a.get('content'))
-        if tag=='a' and 'href' in a: self.links.append(a['href'])
+        if tag=='a' and 'href' in a:
+            self.links.append(a['href'])
+            if 'primary' in a.get('class','').split(): self.work_primary.append(a['href'])
         if tag=='h1': self.h1+=1
         if tag=='title': self.title+=1
         if tag=='article' and 'muse-entry' in a.get('class','').split(): self.cards+=1
@@ -38,7 +41,11 @@ for u,h in pages.items():
             assert lookup in pages,(u,l,lookup)
             assert not p.fragment or p.fragment in pages[lookup].ids,(u,l,p.fragment)
     if u!=base+'/':
+        assert h.styles==['../styles.css'] and (root/'works'/'styles.css').is_file(), u
         assert any(urljoin(u,l).split('#')[0]==base+'/' for l in h.links)
 home=pages[base+'/']
+work_pages=[u for u in pages if u!=base+'/']
+assert set(urljoin(base+'/',x) for x in home.work_primary)==set(work_pages), home.work_primary
+assert len(home.work_primary)==len(work_pages)==7
 assert home.cards==home.copy==home.readonly and home.cards>=7
 print(f'OK: {len(pages)} canonical pages, internal links and anchors; {home.cards} Muse cards and copy controls')

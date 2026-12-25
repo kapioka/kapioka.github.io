@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Global Market Monitor：株式・債券・為替をまとめて週次確認</title>
+<meta name="description" content="株式・債券・為替・コモディティのデータをHTMLレポートで整理するWindows向けPythonツール。判定根拠、欠測、警戒履歴を確認。">
+<link rel="canonical" href="https://kapioka.github.io/works/global-market-monitor/">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header><a href="../../#works">← かぴおかの作品棚</a><span>Windows / Python</span></header>
+<main>
+<small>Global Market Monitor</small>
+<h1>Global Market Monitor：株式・債券・為替をまとめて週次確認</h1>
+<p>毎週複数の市場指標を個別に見て、今何を確認すべきか整理するのは大変です。市場の状態や次に見る条件、データの制約を一つのレポートにまとめる道具です。</p>
+<div class="page-actions"><a class="action" href="https://github.com/kapioka/global-market-monitor/releases/latest">Windows用ソースZIPの配布ページ →</a><a href="../../#works">他の作品を見る</a></div>
+<h2>できること</h2>
+<ul>
+<li>株式・セクター・債券・信用・為替・商品などを横断して整理し、週次のHTMLレポートを生成。</li>
+<li>補足画面で市場判断の根拠・データ品質・過去の警戒局面を確認。</li>
+<li>取得失敗や欠測は正常な状態と区別して表示する設計です。</li>
+</ul>
+<h2>はじめ方</h2>
+<ul>
+<li>WindowsにPython 3.11.5以上と依存ライブラリが必要です。ソースZIPは別フォルダに展開し、旧版の設定・履歴を上書きしないでください。</li>
+<li>READMEに従ってライブラリを入れ、run_main.batから起動します。サンプル実行では実相場データなしで出力例を確認できます。</li>
+<li><a href="https://github.com/kapioka/global-market-monitor/blob/main/docs/visuals/risk_engine_v2_episode_chronicle_implemented_mobile.png">スマホでの旧画面参考画像</a>も公開しています。</li>
+</ul>
+<h2>FAQと制約</h2>
+<ul>
+<li>値動きの予測・個別の売買指示・利益保証を行うものではありません。サンプルを投資判断に使わないでください。</li>
+<li>定期動作はPCが稼働している必要があり、GitHub Actionsは検証・配布用です。利用条件は個人の私的かつ非商用の実行に限定されています。</li>
+</ul>
+<h2>公開版・検証（2026年12月25日確認）</h2>
+<ul>
+<li>v0.12.2。Windows CI成功、サンプル出力先の分離や定期処理の例外復帰を改善。自宅PC実動作と実相場48系列の一括取得は未確認です。</li>
+</ul>
+<h2>仕様・配布元と根拠</h2>
+<ul><li><a href="https://github.com/kapioka/global-market-monitor">公式README・導入手順</a></li><li><a href="https://github.com/kapioka/global-market-monitor/releases/tag/v0.12.2">v0.12.2リリース</a></li><li><a href="https://github.com/kapioka/global-market-monitor/blob/main/docs/validation_limits.md">検証の限界</a></li></ul>
+</main>
+<footer>制作　かぴおか　·　<a href="../../#works">作品一覧</a>　·　<a href="../../#muse">Muse作品一覧</a></footer>
+</body>
+</html>
