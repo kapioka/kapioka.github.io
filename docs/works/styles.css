@@ -19,3 +19,13 @@ header{gap:12px;flex-wrap:wrap}
 .action{display:inline-flex;align-items:center;min-height:44px;padding:.55rem 1rem;background:#105e50;color:#fff;text-decoration:none;font-weight:800;border:1px solid #123e34;box-shadow:2px 2px #b9cebb}
 .action:hover{background:#084a3f}
 .page-actions a:not(.action){display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+
+.muse-entry .muse-instruction{font-size:.88rem;color:#455b55;margin:.35rem 0 .65rem;font-weight:700}
+.muse-actions{display:flex;gap:8px 12px;flex-wrap:wrap;align-items:center;margin-top:auto}
+.muse-actions a{display:inline-flex;align-items:center;min-height:44px;margin:0}
+.muse-copy{font:inherit;line-height:1.4;cursor:pointer;text-align:left;max-width:100%}
+.muse-copy:focus-visible,.muse-entry summary:focus-visible{outline:3px solid #ac3e33;outline-offset:4px}
+.muse-status{display:block;min-height:1.4em;font-size:.82rem;color:#105e50}
+.muse-entry details{font-size:.88rem;margin-top:.2rem;min-width:0}
+.muse-entry summary{min-height:44px;align-content:center;cursor:pointer;color:#105e50}
+.muse-entry textarea{display:block;min-height:8em;width:100%;max-width:100%;resize:vertical;padding:9px;font:inherit;border:1px solid #879b85;color:#152f2c;background:#fff;overflow-wrap:anywhere}

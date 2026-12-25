@@ -24,10 +24,15 @@
 <p>Android 10以上に対応。スマホをしまったまま、登録した場所の近くで気づきたい人向けです。GitHubの配布ページで「Assets」から .apk ファイルを選びます。</p>
 <a href="https://github.com/kapioka/chikabell/releases/latest">Android版の配布ページへ →</a>
 </article>
-<article>
+<article class="muse-entry">
 <h3>Muse簡易版｜現在地を送る</h3>
 <p>Museのスペースに場所を登録し、チャットで現在地を送ると、近い順に探せます。常時の位置監視や自動通知はありません。利用できる機能や料金を先に確認してください。</p>
-<a href="https://github.com/kapioka/ai-prompt-library/blob/main/prompts/muse-spaces/chikaberu-lite.md">簡易版を作るプロンプトを開く →</a>
+<p class="muse-instruction">①コピー　②Museのチャットに貼り付けて送る</p>
+<div class="muse-actions"><button type="button" class="muse-copy action">Museへのお願いをコピー</button><a href="https://github.com/kapioka/ai-prompt-library/blob/main/prompts/muse-spaces/chikaberu-lite.md">詳しい資料を見る</a></div>
+<span class="muse-status" role="status" aria-live="polite"></span>
+<details><summary>お願いの文章を見る・手動でコピー</summary><textarea readonly aria-label="ちかベル簡易版のお願い文">このURLのプロンプトに沿って、私が行きたい場所を登録し、外出先で現在地を送ると近い場所を教えてくれる「ちかベル簡易版」を作ってください。利用できる機能と料金を先に確認してください。
+
+https://github.com/kapioka/ai-prompt-library/blob/main/prompts/muse-spaces/chikaberu-lite.md</textarea></details>
 </article>
 </section>
 <h2>Googleマップで見つけた店を登録するには？</h2>
@@ -55,5 +60,6 @@
 <p>詳しい根拠：<a href="https://github.com/kapioka/chikabell/blob/main/docs/releases/v0.2.6.md">v0.2.6リリース記録</a>、<a href="https://github.com/kapioka/chikabell/blob/main/docs/releases/v0.2.5.md">期間指定の検証記録</a>。個人開発の現状提供・無保証の成果物です。</p>
 </main>
 <footer>制作　かぴおか　·　<a href="https://note.com/open_koala1852/n/n6015e7f8ca3b">制作の話</a>　·　<a href="https://github.com/kapioka/chikabell">仕様と検証状況</a>　·　<a href="../../#muse">Muse作品一覧</a></footer>
+<script src="../../muse-copy.js" defer></script>
 </body>
 </html>

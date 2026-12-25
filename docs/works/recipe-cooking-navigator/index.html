@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<title>レシピ調理ナビ：手が汚れていても声で進めるAndroid調理アプリ</title>
-<meta name="description" content="AIで作ったレシピを取り込み、材料・分量・準備を確認して一工程ずつ調理。読み上げ・音声操作・タイマー・調理後評価に対応するAndroidアプリ。">
+<title>レシピ調理ナビ｜AndroidアプリとMuse簡易版の違い・使い方</title>
+<meta name="description" content="AIで作ったレシピを取り込み、材料・分量・準備を確認して一工程ずつ調理。読み上げ・音声操作に対応するAndroid版と、Muse内で使う簡易版の違いや入手方法を紹介。">
 <link rel="canonical" href="https://kapioka.github.io/works/recipe-cooking-navigator/">
 <link rel="stylesheet" href="../styles.css">
 </head>
@@ -15,8 +15,26 @@
 <small>レシピ調理ナビ</small>
 <h1>レシピ調理ナビ：手が汚れていても声で進めるAndroid調理アプリ</h1>
 <p>料理中、手が濡れているのに分量を確認するためスマホへ戻る。そんな手間を減らし、レシピを読んで終わりにせず、実際に作るところまで支援する道具です。</p>
-<div class="page-actions"><a class="action" href="https://github.com/kapioka/recipe-cooking-navigator/releases/latest">Android版を入手（GitHub Releases） →</a><a href="../../#works">他の作品を見る</a></div>
-<h2>できること</h2>
+<div class="page-actions"><a class="action" href="https://github.com/kapioka/recipe-cooking-navigator/releases/latest">Android版を入手（GitHub Releases） →</a><a href="#compare">Muse簡易版との違い</a></div>
+<h2 id="compare">Android版とMuse簡易版、どちらが向いている？</h2>
+<section aria-label="レシピ調理ナビの選び方">
+<article>
+<h3>Android版｜声で進める本格版</h3>
+<p>手がふさがる調理中に音声操作・読み上げ・タイマーを使いたい方に。取得済みレシピの端末内保存・履歴管理や、調理後の評価にも対応。AIでレシピを新規作成・改善依頼するには接続が必要です。</p>
+<a href="https://github.com/kapioka/recipe-cooking-navigator/releases/latest">Android版の配布ページへ →</a>
+</article>
+<article class="muse-entry">
+<h3>Muse簡易版｜Museの中で使う</h3>
+<p>短い希望からレシピを登録、人数に合わせた分量・一手順ずつの調理画面・タイマー・感想や改良メモの仕組みをMuseのスペースに作るプロンプトです。Androidアプリのようなオフライン利用はできません。対応機能や料金は先に確認してください。</p>
+<p class="muse-instruction">①コピー　②Museのチャットに貼り付けて送る</p>
+<div class="muse-actions"><button type="button" class="muse-copy action">Museへのお願いをコピー</button><a href="https://github.com/kapioka/ai-prompt-library/blob/main/prompts/muse-spaces/recipe-navi-lite.md">詳しい資料を見る</a></div>
+<span class="muse-status" role="status" aria-live="polite"></span>
+<details><summary>お願いの文章を見る・手動でコピー</summary><textarea readonly aria-label="レシピ調理ナビ簡易版のお願い文">このURLのプロンプトセットに沿って、Muse内に「レシピ調理ナビ簡易版」を作ってください。短い希望文から料理を考え、レシピを登録し、人数に合わせて分量を調整しながら一手順ずつ調理できるようにしてください。利用できる機能と料金を先に確認してください。
+
+https://github.com/kapioka/ai-prompt-library/blob/main/prompts/muse-spaces/recipe-navi-lite.md</textarea></details>
+</article>
+</section>
+<h2>Android版でできること</h2>
 <ul>
 <li>人数に応じて材料と工程の分量を換算し、器具や下準備・全体工程を調理前に確認。</li>
 <li>調理モードで一工程ずつ表示、音声による「次」「読んで」などの操作と読み上げ、手動開始タイマー。</li>
@@ -32,7 +50,7 @@
 <ul>
 <li>iPhone版は未公開。利用するAIの接続や料金・利用枠は環境に依存します。サンプル取り込みや手順表示はAI接続なしで試せます。</li>
 <li>タイマー終了で工程が自動移動することはありません。レシピの食品安全や加熱の判断は利用者が確認してください。旧v1を番号だけ変えて取り込むことはできません。</li>
-<li>Museで簡易版を作りたい場合は<a href="https://github.com/kapioka/ai-prompt-library/blob/main/prompts/muse-spaces/recipe-navi-lite.md">レシピ調理ナビ簡易版プロンプト</a>を使えます。Androidアプリとは異なる仕組みです。</li>
+<li>Muse簡易版では上の「Museへのお願いをコピー」から、Museのチャットに貼り付けて構築を始められます。</li>
 </ul>
 <h2>公開版・検証（2026年12月25日確認）</h2>
 <ul>
@@ -43,5 +61,6 @@
 <ul><li><a href="https://github.com/kapioka/recipe-cooking-navigator">公式README</a></li><li><a href="https://github.com/kapioka/recipe-cooking-navigator/releases/tag/v0.2.7">v0.2.7リリース記録</a></li><li><a href="https://github.com/kapioka/recipe-cooking-navigator/blob/main/DISCLAIMER.md">食品安全と無保証の注意</a></li></ul>
 </main>
 <footer>制作　かぴおか　·　<a href="../../#works">作品一覧</a>　·　<a href="../../#muse">Muse作品一覧</a></footer>
+<script src="../../muse-copy.js" defer></script>
 </body>
 </html>
