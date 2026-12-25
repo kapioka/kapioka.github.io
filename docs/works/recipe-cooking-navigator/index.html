@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>レシピ調理ナビ：手が汚れていても声で進めるAndroid調理アプリ</title>
+<meta name="description" content="AIで作ったレシピを取り込み、材料・分量・準備を確認して一工程ずつ調理。読み上げ・音声操作・タイマー・調理後評価に対応するAndroidアプリ。">
+<link rel="canonical" href="https://kapioka.github.io/works/recipe-cooking-navigator/">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header><a href="../../#works">← かぴおかの作品棚</a><span>料理 / Android</span></header>
+<main>
+<small>レシピ調理ナビ</small>
+<h1>レシピ調理ナビ：手が汚れていても声で進めるAndroid調理アプリ</h1>
+<p>料理中、手が濡れているのに分量を確認するためスマホへ戻る。そんな手間を減らし、レシピを読んで終わりにせず、実際に作るところまで支援する道具です。</p>
+<div class="page-actions"><a class="action" href="https://github.com/kapioka/recipe-cooking-navigator/releases/latest">Android版を入手（GitHub Releases） →</a><a href="../../#works">他の作品を見る</a></div>
+<h2>できること</h2>
+<ul>
+<li>人数に応じて材料と工程の分量を換算し、器具や下準備・全体工程を調理前に確認。</li>
+<li>調理モードで一工程ずつ表示、音声による「次」「読んで」などの操作と読み上げ、手動開始タイマー。</li>
+<li>調理結果の評価や変更点を記録し、選んだレシピの版からAIへ改善を依頼できます。</li>
+</ul>
+<h2>最初の使い方</h2>
+<ul>
+<li>GitHub Releasesで正式署名済みAPKを入手しAndroidへインストールします。既存版はアンインストールせず上書きしてください。</li>
+<li><a href="https://github.com/kapioka/recipe-cooking-navigator/blob/main/examples/recipe-example.json">サンプルレシピ</a>を取り込んで動作を試せます。AIで作る場合は<a href="https://github.com/kapioka/ai-prompt-library/tree/main/prompts/food-drink/recipe-cooking-navigator">対応プロンプト</a>を使い、Recipe v2形式で保存します。</li>
+<li>材料と下準備を確認してから調理モードへ。音声認識が難しい環境では画面操作も使えます。</li>
+</ul>
+<h2>FAQと制約</h2>
+<ul>
+<li>iPhone版は未公開。利用するAIの接続や料金・利用枠は環境に依存します。サンプル取り込みや手順表示はAI接続なしで試せます。</li>
+<li>タイマー終了で工程が自動移動することはありません。レシピの食品安全や加熱の判断は利用者が確認してください。旧v1を番号だけ変えて取り込むことはできません。</li>
+<li>Museで簡易版を作りたい場合は<a href="https://github.com/kapioka/ai-prompt-library/blob/main/prompts/muse-spaces/recipe-navi-lite.md">レシピ調理ナビ簡易版プロンプト</a>を使えます。Androidアプリとは異なる仕組みです。</li>
+</ul>
+<h2>公開版・検証（2026年12月25日確認）</h2>
+<ul>
+<li>v0.2.7。302テスト、静的解析、正式署名ビルド。Pixel 10aで既存版から更新・起動、検証版でサンプル取り込みとタイマー終了を確認。</li>
+<li>複数タイマーの同時利用、外部AIの新規往復は未確認です。</li>
+</ul>
+<h2>仕様・配布元と根拠</h2>
+<ul><li><a href="https://github.com/kapioka/recipe-cooking-navigator">公式README</a></li><li><a href="https://github.com/kapioka/recipe-cooking-navigator/releases/tag/v0.2.7">v0.2.7リリース記録</a></li><li><a href="https://github.com/kapioka/recipe-cooking-navigator/blob/main/DISCLAIMER.md">食品安全と無保証の注意</a></li></ul>
+</main>
+<footer>制作　かぴおか　·　<a href="../../#works">作品一覧</a>　·　<a href="../../#muse">Muse作品一覧</a></footer>
+</body>
+</html>
