@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>ちかベル｜行きたい店の近くで知らせるAndroidアプリとMuse簡易版の違い</title>
+<meta name="description" content="SNSで見つけた店を保存し、近くを通ったときに思い出すための「ちかベル」。Android版の近接通知、催事の期間指定、現在地を送って探すMuse簡易版の違いと入手方法を紹介します。">
+<link rel="canonical" href="https://kapioka.github.io/works/chikabell/">
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:1.5rem 5% 4rem;max-width:58rem;background:#faf5e8;color:#152f2c;font:1rem/1.85 system-ui,sans-serif;overflow-wrap:anywhere}
+a{color:#105e50;text-underline-offset:.23em}
+header{display:flex;justify-content:space-between;border-bottom:1px solid #bcbca9;padding-bottom:.8rem}
+h1,h2,h3{line-height:1.45;text-wrap:balance}
+h1{font-size:clamp(2rem,6vw,3rem);margin:.4em 0}
+h2{font-size:1.4rem;margin-top:2em}
+small{display:block;margin-top:2.5rem;color:#913c2a;font-weight:700;letter-spacing:.08em}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem}
+article{background:#fffdf6;border:1px solid #d6d2bd;border-radius:16px;padding:1.25rem;display:flex;flex-direction:column}
+h3{margin:0} article a{margin-top:auto;font-weight:bold}
+strong{color:#923724}
+li{margin-bottom:.7em}
+footer{margin-top:2rem;border-top:1px solid #bcbca9;padding-top:1rem}
+</style>
+</head>
+<body>
+<header><a href="../../">← かぴおかの作品棚</a><span>お出かけ</span></header>
+<main>
+<small>ちかベル ／ ChikaBell</small>
+<h1>ちかベル：行きたいお店の近くで思い出せるAndroidアプリ</h1>
+<p>帰りの電車でSNSの保存リストを開いて、さっき歩いた通りに気になるお店があったと気づく。そんなときのために作ったのが「ちかベル」です。</p>
+<p>Android版は、保存した場所の近くを通るとスマホに通知するアプリです。<strong>通知は遅れたり届かなかったりすることがあります。</strong> 見逃すと困る予定には使わないでください。</p>
+<h2 id="compare">近くに来たら知らせてほしい？　自分で探したい？</h2>
+<section aria-label="ちかベルの選び方">
+<article>
+<h3>Android版｜自動で通知</h3>
+<p>Android 10以上に対応。スマホをしまったまま、登録した場所の近くで気づきたい人向けです。GitHubの配布ページで「Assets」から .apk ファイルを選びます。</p>
+<a href="https://github.com/kapioka/chikabell/releases/latest">Android版の配布ページへ →</a>
+</article>
+<article>
+<h3>Muse簡易版｜現在地を送る</h3>
+<p>Museのスペースに場所を登録し、チャットで現在地を送ると、近い順に探せます。常時の位置監視や自動通知はありません。利用できる機能や料金を先に確認してください。</p>
+<a href="https://github.com/kapioka/ai-prompt-library/blob/main/prompts/muse-spaces/chikaberu-lite.md">簡易版を作るプロンプトを開く →</a>
+</article>
+</section>
+<h2>Googleマップで見つけた店を登録するには？</h2>
+<ol>
+<li>Googleマップでお店を開き、共有先にAndroid版の「ちかベル」を選びます。</li>
+<li>店名と地図上の位置を確認します。共有リンクを解析できないときは手入力で登録します。目印や食べたいものをメモしておくと、あとで思い出せます。</li>
+<li>通知の対象期間を選んで保存します。外出前に端末の位置情報と通知の許可を確認しましょう。</li>
+</ol>
+<h2>期間限定の催事だけ知らせてもらえる？</h2>
+<p>Android版では地点ごとに「期間を指定」を選べます。例えば週末の物産展なら、土曜日を開始日、日曜日を終了日にします。終了後は通常の一覧から外れますが、「終了した地点」から日付を変えて再利用できます。</p>
+<p>省電力設定などで監視開始が遅れる場合があります。v0.2.6公開時のREADMEでは、開始日と終了日の自動切り替えは実機での確認が残っています。</p>
+<h2>よくある質問</h2>
+<h3>通知は必ず届きますか？</h3>
+<p>いいえ。位置情報の精度やAndroidのバックグラウンド制限、バッテリー設定などに左右されます。強制停止中はアプリを再び開くまで背景処理が停止します。確実な到着・業務・安全管理の通知には使わないでください。</p>
+<h3>どこから入手できますか？ iPhoneでも使えますか？</h3>
+<p>Android 10以上が対象です。<a href="https://github.com/kapioka/chikabell/releases/latest">GitHub Releases</a>の正式署名済みAPKから入手できます。Google Play版とiPhone版は公開されていません。Muse簡易版はAndroidの自動通知アプリとは別の仕組みです。</p>
+<h3>位置情報や登録した店はどう扱われますか？</h3>
+<p>Android版の地点・メモ・通知履歴は端末内に保存します。地図取得や、利用者が選んだAI検索などは通信が必要です。現在地をAI検索へ送るのは明示的に選択した場合だけです。詳しくは<a href="https://github.com/kapioka/chikabell/blob/main/PRIVACY.md">プライバシー説明</a>を参照してください。</p>
+<h2>公開版と確認できたこと</h2>
+<p>2026年12月25日確認：公開版 v0.2.6。地点編集時のタグ入力と一覧の並び順・スクロール位置保持を改善しています。</p>
+<ul>
+<li>確認済み：Pixel 10a（Android 17）で既存版から上書き・起動。Windows上の単体テスト、lint、署名ビルド、地図JavaScriptテスト7件。</li>
+<li>未確認：端末上のタグ入力→保存、編集後の一覧復帰、期間の自動切替、実際の外出での通知。すべての端末での動作を保証しません。</li>
+</ul>
+<p>詳しい根拠：<a href="https://github.com/kapioka/chikabell/blob/main/docs/releases/v0.2.6.md">v0.2.6リリース記録</a>、<a href="https://github.com/kapioka/chikabell/blob/main/docs/releases/v0.2.5.md">期間指定の検証記録</a>。個人開発の現状提供・無保証の成果物です。</p>
+</main>
+<footer>制作　かぴおか　·　<a href="https://github.com/kapioka/chikabell">仕様と検証状況</a>　·　<a href="../../#muse">Muse作品一覧</a></footer>
+</body>
+</html>
