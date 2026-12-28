@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>カレンダー移行アシスト｜Yahoo!カレンダーからGoogleカレンダーへ</title>
+<meta name="description" content="Yahoo!カレンダーの予定をGoogleカレンダーに移すための無料の非公式Chrome拡張試作。初心者向け図入りPDF、Windowsで検証済みの手順と制限、配布ZIPを紹介。">
+<link rel="canonical" href="https://kapioka.github.io/works/calendar-migration-assist/">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header><a href="../../#works">← かぴおかの作品棚</a><span>Windows / Chrome拡張</span></header>
+<main>
+<small>CALENDAR MIGRATION ASSIST / v0.1.0 試作版</small>
+<h1>Yahoo!カレンダーからGoogleカレンダーへ、予定をお引っ越し。</h1>
+<p>カレンダーを変えたいけれど、予定を全部入力し直すのは大変。パソコンで表示した予定を集め、Googleカレンダーに読み込めるファイルとして保存する道具です。</p>
+<h2>パソコンが初めての方へ</h2>
+<p>まずは図入りの説明書をご覧ください。最初の準備と最後の読み込みは、パソコンに詳しい人と一緒に行うことをおすすめします。</p>
+<div class="page-actions"><a class="action" href="beginner-guide.pdf">図入りの説明書を開く（PDF・3ページ） →</a><a href="https://github.com/kapioka/calendar-migration-assist/archive/refs/heads/main.zip">ツールをダウンロード（ZIP）</a></div>
+<h2>使い方は3段階</h2>
+<ol><li><strong>準備：</strong>WindowsのChromeに拡張機能を読み込みます。</li><li><strong>予定を集める：</strong>Yahoo!カレンダーで予定のある日を選び、収集ボタンを押します。複数日にわたって集められます。</li><li><strong>移す：</strong>保存したファイルをGoogleの新しい専用カレンダーへ1回だけ読み込み、スマホでも確認します。</li></ol>
+<h2>このツールでできること・できないこと</h2>
+<ul><li>通常、終日、日またぎ、場所・メモ、繰り返しの個別発生分を収集します。</li><li>月の予定をすべて自動で収集する機能はありません。予定のある日を選びます。</li><li>繰り返しの将来ルール、通知・色・招待・共有状態は移行できません。</li><li>Yahoo!の原本は変更・削除しません。収集データは端末内で処理し、ツールから外部へ送信しません。</li><li>Yahoo!・Google公式のツールではありません。無料の試作版です。元の予定は消さず、必ず読み込み結果を照合してください。</li></ul>
+<h2>検証結果（2026年12月29日）</h2>
+<p>WindowsのChromeで架空の6件を収集し、Googleカレンダーへの取り込み6/6件、日時・場所・メモなどの一致を確認しました。変換テスト9件合格。Edge、iPhoneでの表示、実際の大量予定は未検証です。</p>
+<h2>関連リンク</h2>
+<ul><li><a href="https://github.com/kapioka/calendar-migration-assist">開発元・詳しい説明（GitHub）</a></li><li><a href="https://support.google.com/calendar/answer/37118?hl=ja">Google公式：予定の読み込み方法</a></li></ul>
+</main>
+<footer>制作　かぴおか　·　<a href="../../#works">作品一覧</a>　·　<a href="../../#muse">Muse作品一覧</a></footer>
+</body>
+</html>
