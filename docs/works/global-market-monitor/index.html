@@ -33,12 +33,14 @@
 <li>値動きの予測・個別の売買指示・利益保証を行うものではありません。サンプルを投資判断に使わないでください。</li>
 <li>定期動作はPCが稼働している必要があり、GitHub Actionsは検証・配布用です。利用条件は個人の私的かつ非商用の実行に限定されています。</li>
 </ul>
-<h2>公開版・検証（2026年12月25日確認）</h2>
+<h2>公開版・検証（2027年1月2日確認）</h2>
 <ul>
-<li>v0.12.2。Windows CI成功、サンプル出力先の分離や定期処理の例外復帰を改善。自宅PC実動作と実相場48系列の一括取得は未確認です。</li>
+<li>v0.12.3：過去判断の検証、危険ラインの特徴量計算、再校正の重複演算を削減。既存の判定・しきい値・画面・履歴は維持。</li>
+<li>Windows実機で同じ48系列の取得済み実市場データを3回ずつ比較：レポート計算の中央値23.59秒から3.01秒（約7.84倍）。通信時間は含まず、主要判定・分析結果は一致。</li>
+<li>Windows CI、ソースZIP検証、実機のキャッシュ利用時のHTML生成を確認。通常の実通信込み起動時間や環境ごとの性能を保証するものではありません。</li>
 </ul>
 <h2>仕様・配布元と根拠</h2>
-<ul><li><a href="https://github.com/kapioka/global-market-monitor">公式README・導入手順</a></li><li><a href="https://github.com/kapioka/global-market-monitor/releases/tag/v0.12.2">v0.12.2リリース</a></li><li><a href="https://github.com/kapioka/global-market-monitor/blob/main/docs/validation_limits.md">検証の限界</a></li></ul>
+<ul><li><a href="https://github.com/kapioka/global-market-monitor">公式README・導入手順</a></li><li><a href="https://github.com/kapioka/global-market-monitor/releases/tag/v0.12.3">v0.12.3リリース</a></li><li><a href="https://github.com/kapioka/global-market-monitor/blob/main/docs/performance_audit_20270102.md">高速化の実測・検証報告</a></li><li><a href="https://github.com/kapioka/global-market-monitor/blob/main/docs/validation_limits.md">検証の限界</a></li></ul>
 </main>
 <footer>制作　かぴおか　·　<a href="../../#works">作品一覧</a>　·　<a href="../../#muse">Muse作品一覧</a></footer>
 </body>
